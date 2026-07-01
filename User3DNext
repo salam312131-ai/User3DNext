@@ -1,0 +1,38 @@
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "Banner"
+gui.ResetOnSpawn = false
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local frame = Instance.new("Frame")
+frame.Parent = gui
+frame.Size = UDim2.new(0, 520, 0, 80)
+frame.Position = UDim2.new(0.5, -260, 0.02, 0)
+frame.BackgroundTransparency = 1
+
+local top = Instance.new("TextLabel")
+top.Parent = frame
+top.Size = UDim2.new(1,0,0.5,0)
+top.BackgroundTransparency = 1
+top.Font = Enum.Font.GothamBlack
+top.TextScaled = false
+top.TextSize = 42
+top.RichText = true
+top.TextStrokeTransparency = 0
+top.TextStrokeColor3 = Color3.fromRGB(0,0,0)
+top.Text = '<font color="#FFD21F">USER - </font><font color="#FFFFFF">'..player.Name..'</font>'
+
+local bottom = Instance.new("TextLabel")
+bottom.Parent = frame
+bottom.Position = UDim2.new(0,0,0.5,0)
+bottom.Size = UDim2.new(1,0,0.5,0)
+bottom.BackgroundTransparency = 1
+bottom.Font = Enum.Font.GothamBlack
+bottom.TextScaled = false
+bottom.TextSize = 38
+bottom.TextStrokeTransparency = 0
+bottom.TextStrokeColor3 = Color3.fromRGB(0,0,0)
+bottom.TextColor3 = Color3.fromRGB(0,255,120)
+bottom.Text = "TRADING / DICING"
